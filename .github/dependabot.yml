@@ -1,6 +1,11 @@
-version: 2
-updates:
-  - package-ecosystem: "github-actions"
-    directory: "/"
-    schedule:
-      interval: "monthly"
+5.	version: 2
+6.	updates:
+7.	  - package-ecosystem: "github-actions"
+8.	    directory: "/"
+9.	    schedule:
+10.	      interval: "monthly"
+11.	  - package-ecosystem: "nuget"
+12.	    directory: "/code/"
+13.	    schedule:
+      interval: "weekly"
+
